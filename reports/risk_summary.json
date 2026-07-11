@@ -1,0 +1,11 @@
+{
+  "n_skus": 200,
+  "by_quadrant": {
+    "Healthy": 178,
+    "Reorder Now": 17,
+    "Markdown / Clear": 5
+  },
+  "total_sales_at_risk_inr": 178624.2,
+  "total_capital_locked_inr": 188749.43,
+  "total_value_at_stake_inr": 367373.63
+}

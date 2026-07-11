@@ -1,0 +1,18 @@
+{
+  "generated_rows": {
+    "sales_daily": 73154,
+    "sku_master": 200,
+    "inventory_snapshots": 10367
+  },
+  "cleaning_log": [
+    "sales_daily: 73,886 rows | sku_master: 204 rows | calendar: 728 rows | inventory_snapshots: 10,367 rows",
+    "Standardised 4 category labels (mixed case -> Title Case)",
+    "Dropped 4 duplicate SKU rows (kept first occurrence) \u2014 204->200",
+    "Filled 4 missing subcategory values with a category-level fallback",
+    "Dropped 732 duplicate sku-date rows \u2014 73886->73154",
+    "Floored 134 negative units_sold values to 0 (return/adjustment noise)",
+    "Imputed 732 missing revenue values as units_sold * unit_price",
+    "Imputed 156 missing lead_time_days with per-SKU median (fallback: global median)",
+    "Wrote analysis-ready dataset: weekly_analysis_ready.csv (10,367 rows, 200 SKUs)"
+  ]
+}

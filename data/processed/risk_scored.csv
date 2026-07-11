@@ -1,0 +1,201 @@
+sku_id,category,on_hand_units,on_order_units,lead_time_days,reorder_point,forecast_demand_horizon,stockout_risk,overstock_risk,risk_quadrant,recommended_action,sales_at_risk_inr,capital_locked_inr,value_at_stake_inr
+SKU0097,Decor,348.0,0.0,28.0,266.0,0.0,0.0,1.0,Markdown / Clear,Promote or discount to free up capital.,0.0,55739.159999999996,55739.159999999996
+SKU0103,Furniture,363.0,1555.0,27.0,383.0,0.0,0.0,1.0,Markdown / Clear,Promote or discount to free up capital.,0.0,54134.189999999995,54134.189999999995
+SKU0040,Furniture,61.0,0.0,24.0,200.0,325.3597336760861,0.6719016247220203,0.0,Reorder Now,Raise a replenishment order before stock runs out.,51083.47336694964,0.0,51083.47336694964
+SKU0002,Furniture,295.0,0.0,17.0,125.0,0.0,0.0,1.0,Markdown / Clear,Promote or discount to free up capital.,0.0,49961.200000000004,49961.200000000004
+SKU0059,Bedding,0.0,0.0,18.0,116.0,186.18166300155872,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,42123.86722790695,0.0,42123.86722790695
+SKU0045,Decor,134.0,0.0,12.0,50.0,0.0,0.0,1.0,Markdown / Clear,Promote or discount to free up capital.,0.0,26403.36,26403.36
+SKU0007,Small Appliances,0.0,0.0,9.0,148.0,633.0158464251393,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,23972.762258296043,0.0,23972.762258296043
+SKU0018,Furniture,0.0,0.0,9.0,120.0,598.9222228222111,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,14349.74865723245,0.0,14349.74865723245
+SKU0061,Bedding,31.0,0.0,12.0,129.0,361.3951253192363,0.6997745890895536,0.0,Reorder Now,Raise a replenishment order before stock runs out.,9264.632276694992,0.0,9264.632276694992
+SKU0031,Decor,0.0,0.0,14.0,141.0,410.74961872617337,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,7442.783091318261,0.0,7442.783091318261
+SKU0050,Decor,0.0,0.0,13.0,73.0,173.64475985660238,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,5262.387135435219,0.0,5262.387135435219
+SKU0198,Small Appliances,0.0,0.0,6.0,57.0,303.02703895629264,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,4889.9906172146875,0.0,4889.9906172146875
+SKU0030,Small Appliances,9.0,0.0,9.0,26.0,126.28227177563465,0.6674117482252673,0.0,Reorder Now,Raise a replenishment order before stock runs out.,4232.294478836192,0.0,4232.294478836192
+SKU0072,Decor,0.0,0.0,18.0,99.0,229.4603427021783,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,3714.3073473691184,0.0,3714.3073473691184
+SKU0184,Furniture,0.0,0.0,15.0,85.0,186.74265475174147,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,3386.711431533369,0.0,3386.711431533369
+SKU0051,Small Appliances,22.0,0.0,11.0,17.0,0.0,0.0,1.0,Markdown / Clear,Promote or discount to free up capital.,0.0,2511.52,2511.52
+SKU0066,Furniture,4.0,0.0,26.0,19.0,36.33658093706959,0.8221753864864436,0.0,Reorder Now,Raise a replenishment order before stock runs out.,2419.024867875864,0.0,2419.024867875864
+SKU0015,Decor,0.0,0.0,5.0,54.0,305.5254735348438,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,2378.7340439498557,0.0,2378.7340439498557
+SKU0071,Furniture,0.0,0.0,13.0,21.0,55.57738982729278,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,1901.2231097205042,0.0,1901.2231097205042
+SKU0063,Decor,0.0,0.0,5.0,4.0,22.38146392240223,1.0,0.0,Reorder Now,Raise a replenishment order before stock runs out.,1028.8545808329043,0.0,1028.8545808329043
+SKU0058,Small Appliances,4.0,0.0,25.0,13.0,22.730895075235267,0.704367118947231,0.0,Reorder Now,Raise a replenishment order before stock runs out.,756.6100952517428,0.0,756.6100952517428
+SKU0049,Furniture,1.0,0.0,5.0,6.0,56.02780832353752,0.8500744496109243,0.0,Reorder Now,Raise a replenishment order before stock runs out.,416.800022602767,0.0,416.800022602767
+SKU0157,Bedding,83.0,431.0,12.0,101.0,330.4971453427975,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0105,Furniture,43.0,0.0,6.0,14.0,96.25297000479081,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0100,Bedding,1131.0,0.0,25.0,318.0,413.7976625971582,0.0,0.4932879542154932,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0101,Decor,234.0,627.0,20.0,298.0,602.5409738849111,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0026,Bedding,287.0,0.0,12.0,152.0,577.4461000229082,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0068,Furniture,0.0,146.0,16.0,120.0,307.9405271360778,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0005,Decor,619.0,0.0,28.0,172.0,254.01566815877794,0.0,0.3747430219352939,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0104,Furniture,0.0,770.0,29.0,377.0,506.46737795611557,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0143,Decor,904.0,0.0,24.0,349.0,608.6066268989476,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0102,Bedding,0.0,465.0,27.0,464.0,636.2978417169718,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0196,Furniture,247.0,0.0,28.0,80.0,109.56909656737716,0.0,0.30171410639719076,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0177,Furniture,0.0,97.0,19.0,41.0,62.36492840197787,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0094,Decor,695.0,0.0,20.0,259.0,429.8229050003736,0.0,0.046778002674748895,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0009,Decor,25.0,0.0,5.0,8.0,47.005644191107706,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0128,Decor,149.0,475.0,24.0,197.0,285.09315963376093,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0133,Small Appliances,71.0,114.0,27.0,131.0,200.0488658886216,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0165,Bedding,0.0,171.0,29.0,93.0,162.8637777936842,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0064,Decor,22.0,117.0,24.0,33.0,58.845996096712035,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0025,Decor,212.0,0.0,24.0,110.0,207.66434117666245,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0166,Furniture,167.0,0.0,18.0,206.0,385.57547595358756,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0134,Decor,274.0,0.0,22.0,112.0,207.08716544874986,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0062,Small Appliances,211.0,895.0,24.0,290.0,416.89322367773974,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0123,Decor,0.0,386.0,20.0,166.0,285.76691347576565,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0124,Small Appliances,204.0,0.0,20.0,217.0,366.11610100393887,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0037,Decor,101.0,0.0,27.0,88.0,175.90249332039156,0.1068284016591711,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0194,Decor,587.0,0.0,28.0,483.0,606.4754329447121,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0167,Decor,44.0,387.0,24.0,178.0,364.2082336361033,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0186,Furniture,244.0,0.0,6.0,77.0,545.0903431261238,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0125,Decor,421.0,0.0,24.0,311.0,611.7675128007146,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0126,Small Appliances,1699.0,0.0,27.0,541.0,700.6130644731941,0.0,0.37000760399894317,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0127,Decor,386.0,0.0,18.0,287.0,640.3576777493987,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0014,Small Appliances,13.0,0.0,12.0,13.0,46.60651459709209,0.023741629397902243,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0185,Furniture,153.0,0.0,25.0,145.0,192.979029611985,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0052,Furniture,752.0,0.0,15.0,203.0,608.712965069235,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0193,Furniture,187.0,0.0,17.0,172.0,414.64015464269795,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0096,Decor,98.0,511.0,18.0,302.0,570.9298519934126,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0144,Decor,0.0,60.0,21.0,20.0,42.33094173669364,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0106,Small Appliances,64.0,0.0,17.0,50.0,107.15785781250155,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0012,Bedding,248.0,0.0,14.0,104.0,368.1709439412563,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0111,Bedding,298.0,0.0,18.0,130.0,300.5268582928442,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0069,Furniture,271.0,0.0,10.0,108.0,480.5805361270732,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0017,Small Appliances,275.0,0.0,20.0,140.0,243.90057536613878,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0033,Furniture,0.0,1038.0,23.0,234.0,507.1900746009461,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0188,Small Appliances,551.0,0.0,21.0,184.0,341.63505773724665,0.0,0.04513285451375078,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0070,Decor,113.0,0.0,9.0,90.0,479.11492213175364,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0142,Small Appliances,0.0,116.0,14.0,44.0,137.48341142152688,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0197,Bedding,12.0,0.0,18.0,7.0,16.99640721537931,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0107,Small Appliances,0.0,631.0,22.0,202.0,261.19763766253357,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0095,Bedding,81.0,323.0,15.0,180.0,421.35007837144565,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0191,Small Appliances,175.0,0.0,8.0,58.0,271.2154246753152,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0046,Bedding,245.0,310.0,20.0,418.0,621.3735024677642,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0004,Small Appliances,186.0,632.0,16.0,197.0,587.9549781701924,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0109,Small Appliances,84.0,0.0,15.0,49.0,123.2310720806789,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0173,Small Appliances,0.0,354.0,20.0,199.0,328.5628343483842,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0141,Furniture,64.0,0.0,27.0,44.0,50.992801299570736,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0110,Furniture,58.0,124.0,16.0,76.0,218.01663527893606,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0023,Furniture,52.0,0.0,17.0,51.0,94.33510117248086,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0108,Furniture,54.0,0.0,28.0,28.0,35.96532155615603,0.0,0.0005785313575994877,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0159,Furniture,66.0,0.0,8.0,27.0,111.4422150173798,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0112,Furniture,297.0,0.0,14.0,105.0,345.3415220784209,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0047,Small Appliances,69.0,405.0,23.0,165.0,311.5792026336883,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0172,Small Appliances,0.0,1231.0,26.0,200.0,315.07390940993844,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0011,Decor,171.0,0.0,27.0,163.0,236.7778216909188,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0129,Furniture,219.0,1219.0,27.0,395.0,474.3915553081725,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0043,Decor,490.0,0.0,22.0,206.0,322.9967830926965,0.0,0.006817189085595832,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0147,Bedding,21.0,0.0,15.0,20.0,59.49205966732882,0.011632807322501717,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0158,Decor,67.0,0.0,27.0,49.0,71.76040755417009,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0098,Furniture,0.0,405.0,20.0,391.0,618.8913192410203,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0099,Decor,346.0,0.0,5.0,72.0,449.9204900496361,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0146,Decor,7.0,363.0,27.0,414.0,505.1819151927367,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0044,Furniture,10.0,45.0,10.0,13.0,57.928775718893874,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0145,Bedding,204.0,370.0,16.0,260.0,619.8659725375255,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0001,Small Appliances,639.0,0.0,21.0,362.0,606.8910250874483,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0176,Furniture,0.0,202.0,17.0,55.0,108.32461646264224,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0114,Small Appliances,293.0,0.0,26.0,281.0,491.26450405353705,0.036552227156000504,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0053,Furniture,0.0,216.0,11.0,150.0,406.34967056452996,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0175,Small Appliances,407.0,0.0,13.0,227.0,581.2283202425399,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0003,Furniture,2.0,87.0,8.0,43.0,226.6166163917025,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0029,Decor,125.0,170.0,11.0,138.0,494.10803135325943,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0140,Furniture,86.0,787.0,19.0,379.0,695.5419730687975,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0113,Furniture,64.0,383.0,14.0,72.0,232.8548244098986,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0132,Furniture,0.0,32.0,25.0,27.0,47.98419571640408,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0013,Small Appliances,511.0,0.0,11.0,186.0,612.4081858309333,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0130,Decor,31.0,158.0,27.0,58.0,64.19646237424847,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0088,Decor,89.0,139.0,14.0,134.0,311.88207584372066,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0181,Decor,369.0,839.0,26.0,370.0,474.53951523417584,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0085,Furniture,820.0,0.0,24.0,240.0,469.9665684463135,0.0,0.09792198428997186,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0074,Bedding,242.0,0.0,9.0,115.0,500.00651493261313,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0087,Small Appliances,108.0,0.0,22.0,76.0,131.3634030050806,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0149,Decor,7.0,0.0,26.0,9.0,14.187530731070515,0.20298376637672386,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0032,Furniture,77.0,0.0,10.0,48.0,140.5296190192905,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0086,Furniture,15.0,38.0,19.0,22.0,45.17501372381947,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0148,Furniture,10.0,27.0,21.0,30.0,44.121924140119084,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0020,Furniture,5.0,30.0,11.0,10.0,38.3916227394801,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0075,Bedding,0.0,517.0,8.0,133.0,633.1779211033074,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0006,Small Appliances,105.0,0.0,9.0,75.0,360.61321432333756,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0055,Furniture,0.0,47.0,5.0,46.0,252.1898449839288,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0152,Bedding,0.0,192.0,12.0,166.0,500.11302089587986,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0091,Bedding,33.0,0.0,6.0,12.0,77.8364691297082,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0156,Small Appliances,0.0,222.0,6.0,144.0,714.5037699624432,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0056,Decor,210.0,0.0,21.0,169.0,332.01476439792293,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0079,Furniture,25.0,150.0,24.0,94.0,110.45719236109602,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0178,Decor,159.0,0.0,6.0,58.0,351.3255963631488,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0182,Furniture,61.0,0.0,9.0,24.0,100.85381223122994,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0080,Decor,0.0,145.0,24.0,70.0,147.21784873141362,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0039,Furniture,503.0,0.0,27.0,400.0,564.6997165786161,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0084,Small Appliances,0.0,609.0,28.0,271.0,519.4134400616686,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0019,Bedding,28.0,45.0,27.0,35.0,41.332738699211994,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0092,Small Appliances,251.0,0.0,23.0,237.0,447.00343438030615,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0021,Small Appliances,99.0,460.0,18.0,132.0,256.02743085712,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0077,Bedding,255.0,0.0,19.0,87.0,172.57498402656566,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0153,Small Appliances,90.0,0.0,7.0,134.0,608.8025794719481,0.11301295656734044,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0057,Furniture,652.0,0.0,29.0,352.0,463.64425204074195,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0078,Furniture,0.0,452.0,24.0,341.0,605.7883349932047,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0189,Furniture,9.0,54.0,19.0,25.0,43.80484511097234,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0028,Furniture,181.0,504.0,15.0,294.0,691.8804706787168,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0076,Small Appliances,0.0,169.0,13.0,104.0,290.6006854304648,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0042,Decor,18.0,0.0,9.0,25.0,113.91403216236483,0.26260181993845616,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0038,Decor,37.0,0.0,16.0,33.0,97.25109409091792,0.0012965827489819486,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0180,Decor,85.0,288.0,19.0,159.0,350.45798653551344,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0183,Decor,53.0,0.0,28.0,37.0,43.61013521931815,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0010,Furniture,38.0,0.0,6.0,18.0,111.61753859103638,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0155,Small Appliances,139.0,0.0,10.0,59.0,252.46987440506675,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0022,Furniture,0.0,875.0,18.0,247.0,517.4740641944247,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0154,Bedding,0.0,0.0,10.0,34.0,0.0,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0027,Small Appliances,492.0,0.0,24.0,336.0,629.0900196876929,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0150,Small Appliances,235.0,0.0,23.0,130.0,247.4699860403262,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0083,Small Appliances,0.0,698.0,18.0,248.0,533.0634341449423,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0199,Decor,0.0,118.0,29.0,73.0,94.07305199876785,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0190,Decor,504.0,0.0,16.0,170.0,375.71605043213634,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0081,Bedding,42.0,0.0,7.0,43.0,194.58971487266473,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0131,Bedding,2.0,0.0,5.0,2.0,14.98144220390678,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0170,Bedding,0.0,190.0,12.0,167.0,431.6239177978363,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0139,Furniture,0.0,71.0,16.0,71.0,144.32412353918093,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0115,Bedding,57.0,0.0,25.0,36.0,58.83196292918232,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0016,Small Appliances,262.0,0.0,22.0,232.0,313.79095884350767,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0160,Small Appliances,315.0,0.0,28.0,214.0,262.13526566790154,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0138,Small Appliances,496.0,0.0,27.0,170.0,267.5540206797003,0.0,0.14153249312411811,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0035,Bedding,280.0,555.0,16.0,286.0,594.0386949296122,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0116,Decor,38.0,0.0,22.0,35.0,54.00264010921408,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0117,Decor,144.0,0.0,22.0,116.0,179.51629148497415,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0161,Small Appliances,25.0,163.0,8.0,77.0,319.771348242277,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0118,Furniture,111.0,0.0,9.0,102.0,583.881059285967,0.112833013227957,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0067,Bedding,694.0,0.0,28.0,221.0,381.22971832930085,0.0,0.1281698845949178,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0024,Decor,654.0,0.0,26.0,264.0,325.65185090028825,0.0,0.2033118782429387,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0008,Furniture,12.0,310.0,12.0,81.0,293.7092785967568,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0171,Furniture,25.0,110.0,26.0,91.0,121.76094782780785,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0122,Furniture,63.0,99.0,19.0,90.0,132.39131650964362,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0135,Decor,58.0,255.0,16.0,148.0,324.8251610690931,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0192,Bedding,94.0,127.0,22.0,111.0,250.44977354074712,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0164,Small Appliances,0.0,79.0,8.0,59.0,213.90492536258182,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0163,Small Appliances,379.0,0.0,17.0,133.0,335.76687455551894,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0093,Decor,275.0,1056.0,23.0,374.0,608.8450367640403,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0195,Small Appliances,0.0,54.0,9.0,67.0,366.38173578678266,0.3121927885983585,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0137,Furniture,121.0,474.0,17.0,205.0,599.0788411097474,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0179,Bedding,1132.0,0.0,29.0,395.0,597.6375549209746,0.0,0.15764984357429412,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0060,Decor,2.0,82.0,9.0,46.0,173.2591671809592,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0041,Furniture,750.0,0.0,24.0,320.0,501.47196475260733,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0151,Decor,10.0,49.0,8.0,15.0,64.23047351783316,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0089,Decor,219.0,0.0,25.0,77.0,111.72087057801497,0.0,0.18409700485486907,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0082,Bedding,0.0,167.0,16.0,156.0,344.2283624156977,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0036,Decor,0.0,175.0,16.0,67.0,125.5445058011047,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0073,Decor,147.0,0.0,26.0,276.0,410.85677703037345,0.42203329301786446,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0090,Small Appliances,0.0,541.0,17.0,193.0,608.8074775176125,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0174,Furniture,5.0,85.0,12.0,67.0,169.1061178782536,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0054,Furniture,370.0,0.0,26.0,337.0,466.5061776898296,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0065,Bedding,79.0,136.0,20.0,167.0,248.40943183275118,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0048,Small Appliances,31.0,70.0,22.0,66.0,127.6253608068676,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0121,Decor,32.0,0.0,11.0,36.0,135.76307773965976,0.10003647371552016,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0136,Bedding,43.0,277.0,18.0,144.0,341.79980040999646,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0168,Furniture,542.0,0.0,29.0,267.0,276.3525654383466,0.0,0.18450511091190655,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0120,Decor,498.0,0.0,20.0,188.0,413.86047073859606,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0187,Decor,0.0,45.0,9.0,27.0,116.40874378083603,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0162,Small Appliances,77.0,207.0,22.0,93.0,143.16200219568466,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0034,Decor,0.0,14.0,6.0,6.0,42.797976212039245,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0119,Furniture,0.0,245.0,6.0,86.0,618.4047791461535,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0169,Bedding,217.0,0.0,19.0,207.0,441.7862615910011,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
+SKU0200,Furniture,4.0,27.0,21.0,29.0,43.27435075417203,0.0,0.0,Healthy,No action needed; leave as is.,0.0,0.0,0.0
